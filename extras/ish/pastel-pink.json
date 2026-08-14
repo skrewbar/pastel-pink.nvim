@@ -1,0 +1,28 @@
+{
+  "name": "Pastel Pink",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#312b2b",
+    "colorPaletteOverrides": [
+      "#272222",
+      "#ff8787",
+      "#83ff99",
+      "#ffeb86",
+      "#8bd1ff",
+      "#ff7ca6",
+      "#80ffd2",
+      "#cbbebe",
+      "#7a6a6a",
+      "#ffaeae",
+      "#aeffbb",
+      "#fff5b0",
+      "#abdcff",
+      "#ffb9ce",
+      "#abffe3",
+      "#ffeeee",
+    ],
+    "cursorColor": "#ffeeee",
+    "foregroundColor": "#ffeeee"
+  }
+}
+

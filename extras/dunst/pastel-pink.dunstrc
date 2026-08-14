@@ -1,0 +1,17 @@
+# Pastel Pink colors for dunst
+# For more configuration options see https://github.com/dunst-project/dunst/blob/master/dunstrc
+
+[urgency_low]
+    background = "#252020"
+    foreground = "#ffeeee"
+    frame_color = "#ffeeee"
+
+[urgency_normal]
+    background = "#312b2b"
+    foreground = "#ffeeee"
+    frame_color = "#ffeeee"
+
+[urgency_critical]
+    background = "#3b2f2f"
+    foreground = "#d55c74"
+    frame_color = "#d55c74"

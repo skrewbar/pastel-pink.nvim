@@ -1,0 +1,12 @@
+[delta]
+  minus-style                   = syntax "#5a373d"
+  minus-non-emph-style          = syntax "#5a373d"
+  minus-emph-style              = syntax "#7b414c"
+  minus-empty-line-marker-style = syntax "#5a373d"
+  line-numbers-minus-style      = "#f3b4bd"
+  plus-style                    = syntax "#4d5751"
+  plus-non-emph-style           = syntax "#4d5751"
+  plus-emph-style               = syntax "#63796f"
+  plus-empty-line-marker-style  = syntax "#4d5751"
+  line-numbers-plus-style       = "#bdecc4"
+  line-numbers-zero-style       = "#7e6565"

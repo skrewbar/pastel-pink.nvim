@@ -1,0 +1,40 @@
+{
+  "name": "Pastel Pink",
+  "type": "custom",
+  "text": {
+    "primary": "#ffeeee",
+    "secondary": "#e6cfcf",
+    "response": "#ffeeee"
+  },
+  "background": {
+    "primary": "#312b2b",
+    "diff": {
+      "added": "#4d5751",
+      "removed": "#5a373d"
+    }
+  },
+  "border": {
+    "default": "#3b2f2f",
+    "focused": "#abddff"
+  },
+  "ui": {
+    "comment": "#9c7676",
+    "symbol": "#e6cfcf",
+    "gradient": ["#abddff", "#ff7ca6", "#c0f0f7"]
+  },
+  "Background": "#312b2b",
+  "Foreground": "#ffeeee",
+  "LightBlue": "#d6f3ff",
+  "AccentBlue": "#ff7ca6",
+  "AccentPurple": "#edc6ff",
+  "AccentCyan": "#c0f0f7",
+  "AccentGreen": "#ffd1b3",
+  "AccentYellow": "#c8f2d0",
+  "AccentRed": "#ff6b82",
+  "DiffAdded": "#4d5751",
+  "DiffRemoved": "#5a373d",
+  "Comment": "#9c7676",
+  "Gray": "#e6cfcf",
+  "DarkGray": "#252020",
+  "GradientColors": ["#abddff", "#ff7ca6", "#c0f0f7"]
+}

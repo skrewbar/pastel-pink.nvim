@@ -1,0 +1,23 @@
+! Pastel Pink colors for Xresources
+
+*background: #312b2b
+*foreground: #ffeeee
+
+*color0: #272222
+*color1: #ff6b82
+*color2: #c8f2d0
+*color3: #ffe1b3
+*color4: #abddff
+*color5: #ff7ca6
+*color6: #c0f0f7
+*color7: #e6cfcf
+
+*color8: #4b3f3f
+*color9: #ff6b82
+*color10: #c8f2d0
+*color11: #ffe1b3
+*color12: #abddff
+*color13: #ff7ca6
+*color14: #c0f0f7
+*color15: #ffeeee
+ 

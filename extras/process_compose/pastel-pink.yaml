@@ -1,0 +1,36 @@
+style:
+  name: pastel_pink
+  body:
+    fgColor: '#ffeeee'
+    bgColor: '#252020'
+    secondaryTextColor: '#e6cfcf'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#7e6565'
+  stat_table:
+    keyFgColor: '#ffe1b3'
+    valueFgColor: '#ffeeee'
+    logoColor: '#ffe1b3'
+  proc_table:
+    fgColor: '#abddff'
+    fgWarning: '#ffe1b3'
+    fgPending: '#7e6565'
+    fgCompleted: '#c8f2d0'
+    fgError: '#d55c74'
+    headerFgColor: '#ffeeee'
+  help:
+    fgColor: '#d6f3ff'
+    keyColor: '#ffeeee'
+    hlColor: '#c8f2d0'
+    categoryFgColor: '#bfe6ff'
+  dialog:
+    fgColor: '#d6f3ff'
+    bgColor: '#272222'
+    contrastBgColor: '#312b2b'
+    attentionBgColor: '#d55c74'
+    buttonFgColor: '#272222'
+    buttonBgColor: '#3b2f2f'
+    buttonFocusFgColor: '#272222'
+    buttonFocusBgColor: '#abddff'
+    labelFgColor: '#ffe1b3'
+    fieldFgColor: '#272222'
+    fieldBgColor: '#4b3f4a'

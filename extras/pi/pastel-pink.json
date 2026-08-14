@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Pastel Pink",
+  "colors": {
+    "accent": "#abddff",
+    "border": "#d6b0b4",
+    "borderAccent": "#c0f0f7",
+    "borderMuted": "#272222",
+    "success": "#b9f0d0",
+    "error": "#d55c74",
+    "warning": "#ffe1b3",
+    "muted": "#e6cfcf",
+    "dim": "#9c7676",
+    "text": "",
+    "thinkingText": "#9c7676",
+
+    "selectedBg": "#6b575a",
+    "userMessageBg": "#252020",
+    "userMessageText": "",
+    "customMessageBg": "#252020",
+    "customMessageText": "",
+    "customMessageLabel": "#edc6ff",
+    "toolPendingBg": "#3b2f2f",
+    "toolSuccessBg": "#3b2f2f",
+    "toolErrorBg": "#392d2f",
+    "toolTitle": "",
+    "toolOutput": "#e6cfcf",
+
+    "mdHeading": "#abddff",
+    "mdLink": "#bdeee8",
+    "mdLinkUrl": "#9c7676",
+    "mdCode": "#abddff",
+    "mdCodeBlock": "#252020",
+    "mdCodeBlockBorder": "#9c7676",
+    "mdQuote": "#9c7676",
+    "mdQuoteBorder": "#9c7676",
+    "mdHr": "#ffd1b3",
+    "mdListBullet": "#ffd1b3",
+
+    "toolDiffAdded": "#4d5751",
+    "toolDiffRemoved": "#5a373d",
+    "toolDiffContext": "#ff9db0",
+
+    "syntaxComment": "#9c7676",
+    "syntaxKeyword": "#edc6ff",
+    "syntaxFunction": "#abddff",
+    "syntaxVariable": "#ffeeee",
+    "syntaxString": "#c8f2d0",
+    "syntaxNumber": "#ffd1b3",
+    "syntaxType": "#d6f3ff",
+    "syntaxOperator": "#bfe6ff",
+    "syntaxPunctuation": "#bfe6ff",
+
+    "thinkingOff": "#7e6565",
+    "thinkingMinimal": "#9c7676",
+    "thinkingLow": "#4b3f4a",
+    "thinkingMedium": "#abddff",
+    "thinkingHigh": "#ff7ca6",
+    "thinkingXhigh": "#edc6ff",
+
+    "bashMode": "#ffd1b3"
+  }
+}

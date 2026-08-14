@@ -1,0 +1,38 @@
+# Pastel Pink color theme for Zathura
+# Swaps Foreground for Background to get a light version if the user prefers
+#
+# Pastel Pink color theme
+#
+set notification-error-bg "#ff6b82"
+set notification-error-fg "#ffeeee"
+set notification-warning-bg "#ffe1b3"
+set notification-warning-fg "#4b3f3f"
+set notification-bg "#312b2b"
+set notification-fg "#ffeeee"
+set completion-bg "#312b2b"
+set completion-fg "#e6cfcf"
+set completion-group-bg "#312b2b"
+set completion-group-fg "#e6cfcf"
+set completion-highlight-bg "#4b3f3f"
+set completion-highlight-fg "#ffeeee"
+set index-bg "#312b2b"
+set index-fg "#ffeeee"
+set index-active-bg "#4b3f3f"
+set index-active-fg "#ffeeee"
+set inputbar-bg "#312b2b"
+set inputbar-fg "#ffeeee"
+set statusbar-bg "#312b2b"
+set statusbar-fg "#ffeeee"
+set highlight-color "#ffe1b3"
+set highlight-active-color "#c8f2d0"
+set default-bg "#312b2b"
+set default-fg "#ffeeee"
+set render-loading true
+set render-loading-fg "#312b2b"
+set render-loading-bg "#ffeeee"
+#
+# Recolor mode settings
+# <C-r> to switch modes
+#
+set recolor-lightcolor "#312b2b"
+set recolor-darkcolor "#ffeeee"

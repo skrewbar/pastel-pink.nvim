@@ -1,0 +1,15 @@
+assistant-output-color: "#ffeeee"
+
+# see the aider extra README for more information about setting the `code-theme`
+# code-theme: pastel-pink
+
+completion-menu-color: "#ffeeee"
+completion-menu-bg-color: "#252020"
+completion-menu-current-color: "#ffeeee"
+completion-menu-current-bg-color: "#3b2f2f"
+
+tool-error-color: "#d55c74"
+tool-output-color: "#abddff"
+tool-warning-color: "#ffe1b3"
+
+user-input-color: "#c8f2d0"

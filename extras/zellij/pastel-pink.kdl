@@ -1,0 +1,22 @@
+// Pastel Pink Zellij Colors
+// Add this file to your `CONFIG_DIR/themes` directory as described here:
+// https://zellij.dev/documentation/themes#getting-zellij-to-pick-up-the-theme
+
+themes {
+    pastel_pink {
+        fg "#ffeeee"
+        bg "#3b2f2f"
+        // Black should match the terminal background color
+        // This ensures the top and bottom bars are transparent
+        black "#312b2b"
+        red "#ff6b82"
+        green "#c8f2d0"
+        yellow "#ffe1b3"
+        blue "#abddff"
+        magenta "#ff7ca6"
+        cyan "#c0f0f7"
+        white "#e6cfcf"
+        orange "#ffd1b3"
+    }
+}
+

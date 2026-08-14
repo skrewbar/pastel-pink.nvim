@@ -1,0 +1,25 @@
+# Pastel Pink
+
+# Syntax Highlighting Colors
+fish_color_normal ffeeee
+fish_color_command c0f0f7
+fish_color_keyword ff7ca6
+fish_color_quote ffe1b3
+fish_color_redirection ffeeee
+fish_color_end ffd1b3
+fish_color_option ff7ca6
+fish_color_error ff6b82
+fish_color_param edc6ff
+fish_color_comment 9c7676
+fish_color_selection --background=6b575a
+fish_color_search_match --background=6b575a
+fish_color_operator c8f2d0
+fish_color_escape ff7ca6
+fish_color_autosuggestion 9c7676
+
+# Completion Pager Colors
+fish_pager_color_progress 9c7676
+fish_pager_color_prefix c0f0f7
+fish_pager_color_completion ffeeee
+fish_pager_color_description 9c7676
+fish_pager_color_selected_background --background=6b575a

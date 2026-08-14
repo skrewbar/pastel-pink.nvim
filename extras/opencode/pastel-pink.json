@@ -1,0 +1,313 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "defs": {
+    "bg": "#312b2b",
+    "bg0": "#312b2b",
+    "bg1": "#252020",
+    "bg2": "#2b2525",
+    "bg3": "#3b2f2f",
+    "bg_dark": "#252020",
+    "bg_dark1": "#1f1a1a",
+    "bg_float": "#252020",
+    "bg_highlight": "#3b2f2f",
+    "bg_popup": "#252020",
+    "bg_search": "#987a7f",
+    "bg_selection": "#3e3435",
+    "bg_sidebar": "#252020",
+    "bg_status": "#231d1d",
+    "bg_statusline": "#252020",
+    "bg_tab": "#1f1a1a",
+    "bg_tree_selection": "#544242",
+    "bg_visual": "#6b575a",
+    "black": "#272222",
+    "blue": "#abddff",
+    "blue0": "#9ac7ff",
+    "blue1": "#d6f3ff",
+    "blue2": "#c0f0f7",
+    "blue5": "#bfe6ff",
+    "blue6": "#e0f7ff",
+    "blue7": "#4b3f4a",
+    "blush": "#ffebeb",
+    "border": "#272222",
+    "border_highlight": "#d6b0b4",
+    "bracket_level1": "#ffeb77",
+    "bracket_level2": "#ffabfc",
+    "bracket_level3": "#84ccff",
+    "comment": "#9c7676",
+    "cyan": "#c0f0f7",
+    "dark3": "#7e6565",
+    "dark5": "#9c7676",
+    "delta_add": "#63796f",
+    "delta_delete": "#7b414c",
+    "diff_add": "#2f3b2f",
+    "diff_change": "#503c3f",
+    "diff_chg": "#2f2b3b",
+    "diff_del": "#3b2b2f",
+    "diff_delete": "#5a373d",
+    "diff_text": "#ff9db0",
+    "error": "#d55c74",
+    "fg": "#ffeeee",
+    "fg0": "#ffeeee",
+    "fg1": "#e6cfcf",
+    "fg2": "#9c7676",
+    "fg3": "#7e6565",
+    "fg_dark": "#e6cfcf",
+    "fg_float": "#ffeeee",
+    "fg_gutter": "#7e6565",
+    "fg_sidebar": "#e6cfcf",
+    "git_add": "#bdecc4",
+    "git_change": "#c7d8ff",
+    "git_delete": "#f3b4bd",
+    "git_ignore": "#7e6565",
+    "green": "#c8f2d0",
+    "green1": "#b9f0d0",
+    "green2": "#9fd9c2",
+    "hint": "#bdeee8",
+    "info": "#ffd1d6",
+    "magenta": "#ff7ca6",
+    "magenta2": "#ff5d95",
+    "operator": "#ffc4c4",
+    "orange": "#ffd1b3",
+    "pink": "#ffb8b8",
+    "pink_deep": "#ff9db0",
+    "pink_light": "#ffd1d6",
+    "pink_pastel": "#ffc8d2",
+    "purple": "#edc6ff",
+    "rainbow_1": "#abddff",
+    "rainbow_2": "#ffe1b3",
+    "rainbow_3": "#c8f2d0",
+    "rainbow_4": "#bdeee8",
+    "rainbow_5": "#ff7ca6",
+    "rainbow_6": "#edc6ff",
+    "rainbow_7": "#ffd1b3",
+    "rainbow_8": "#ff6b82",
+    "red": "#ff6b82",
+    "red1": "#d55c74",
+    "red_desaturated": "#e67a8f",
+    "rose": "#ff9abb",
+    "selection": "#493f3f",
+    "string": "#ffe4c4",
+    "teal": "#bdeee8",
+    "terminal_black": "#4b3f3f",
+    "terminal_black_bright": "#7a6a6a",
+    "terminal_blue": "#8bd1ff",
+    "terminal_blue_bright": "#abdcff",
+    "terminal_cyan": "#80ffd2",
+    "terminal_cyan_bright": "#abffe3",
+    "terminal_green": "#83ff99",
+    "terminal_green_bright": "#aeffbb",
+    "terminal_magenta": "#ff7ca6",
+    "terminal_magenta_bright": "#ffb9ce",
+    "terminal_red": "#ff8787",
+    "terminal_red_bright": "#ffaeae",
+    "terminal_white": "#cbbebe",
+    "terminal_white_bright": "#ffeeee",
+    "terminal_yellow": "#ffeb86",
+    "terminal_yellow_bright": "#fff5b0",
+    "todo": "#ffb8b8",
+    "warning": "#ffe1b3",
+    "yellow": "#ffe1b3"
+  },
+  "theme": {
+    "primary": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "secondary": {
+      "dark": "purple",
+      "light": "purple"
+    },
+    "accent": {
+      "dark": "orange",
+      "light": "orange"
+    },
+    "error": {
+      "dark": "red1",
+      "light": "red1"
+    },
+    "warning": {
+      "dark": "yellow",
+      "light": "yellow"
+    },
+    "success": {
+      "dark": "green",
+      "light": "green"
+    },
+    "info": {
+      "dark": "blue2",
+      "light": "blue2"
+    },
+    "text": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "textMuted": {
+      "dark": "fg_dark",
+      "light": "fg_dark"
+    },
+    "background": {
+      "dark": "bg",
+      "light": "bg"
+    },
+    "backgroundPanel": {
+      "dark": "bg_dark",
+      "light": "bg_dark"
+    },
+    "backgroundElement": {
+      "dark": "bg_highlight",
+      "light": "bg_highlight"
+    },
+    "border": {
+      "dark": "black",
+      "light": "black"
+    },
+    "borderActive": {
+      "dark": "border_highlight",
+      "light": "border_highlight"
+    },
+    "borderSubtle": {
+      "dark": "dark3",
+      "light": "dark3"
+    },
+    "diffAdded": {
+      "dark": "green1",
+      "light": "green1"
+    },
+    "diffRemoved": {
+      "dark": "red1",
+      "light": "red1"
+    },
+    "diffContext": {
+      "dark": "fg_dark",
+      "light": "fg_dark"
+    },
+    "diffHunkHeader": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "diffHighlightAdded": {
+      "dark": "git_add",
+      "light": "git_add"
+    },
+    "diffHighlightRemoved": {
+      "dark": "git_delete",
+      "light": "git_delete"
+    },
+    "diffAddedBg": {
+      "dark": "diff_add",
+      "light": "diff_add"
+    },
+    "diffRemovedBg": {
+      "dark": "diff_delete",
+      "light": "diff_delete"
+    },
+    "diffContextBg": {
+      "dark": "bg_highlight",
+      "light": "bg_highlight"
+    },
+    "diffLineNumber": {
+      "dark": "fg_gutter",
+      "light": "fg_gutter"
+    },
+    "diffAddedLineNumberBg": {
+      "dark": "diff_add",
+      "light": "diff_add"
+    },
+    "diffRemovedLineNumberBg": {
+      "dark": "diff_delete",
+      "light": "diff_delete"
+    },
+    "markdownText": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "markdownHeading": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "markdownLink": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "markdownLinkText": {
+      "dark": "teal",
+      "light": "teal"
+    },
+    "markdownCode": {
+      "dark": "green",
+      "light": "green"
+    },
+    "markdownBlockQuote": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "markdownEmph": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "markdownStrong": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "markdownHorizontalRule": {
+      "dark": "fg_gutter",
+      "light": "fg_gutter"
+    },
+    "markdownListItem": {
+      "dark": "blue5",
+      "light": "blue5"
+    },
+    "markdownListEnumeration": {
+      "dark": "orange",
+      "light": "orange"
+    },
+    "markdownImage": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "markdownImageText": {
+      "dark": "teal",
+      "light": "teal"
+    },
+    "markdownCodeBlock": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "syntaxComment": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "syntaxKeyword": {
+      "dark": "purple",
+      "light": "purple"
+    },
+    "syntaxFunction": {
+      "dark": "blue",
+      "light": "blue"
+    },
+    "syntaxVariable": {
+      "dark": "fg",
+      "light": "fg"
+    },
+    "syntaxString": {
+      "dark": "green",
+      "light": "green"
+    },
+    "syntaxNumber": {
+      "dark": "orange",
+      "light": "orange"
+    },
+    "syntaxType": {
+      "dark": "blue1",
+      "light": "blue1"
+    },
+    "syntaxOperator": {
+      "dark": "blue5",
+      "light": "blue5"
+    },
+    "syntaxPunctuation": {
+      "dark": "fg_dark",
+      "light": "fg_dark"
+    }
+  }
+}

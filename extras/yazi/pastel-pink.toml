@@ -10,7 +10,7 @@ preview_hovered = { bg = "#3b2f2f" }
 
 # Find
 find_keyword  = { fg = "#252020", bg = "#ffd1b3", bold = true }
-find_position = { fg = "#ffd1d6", bg = "#463c3c", bold = true }
+find_position = { fg = "#abddff", bg = "#3d3d40", bold = true }
 
 # Marker
 marker_copied   = { fg = "#c8f2d0", bg = "#c8f2d0" }
@@ -114,7 +114,7 @@ title   = { fg = "#d6b0b4" }
 
 # Notify
 [notify]
-title_info  = { fg = "#ffd1d6" }
+title_info  = { fg = "#abddff" }
 title_warn  = { fg = "#ffe1b3" }
 title_error = { fg = "#d55c74" }
 

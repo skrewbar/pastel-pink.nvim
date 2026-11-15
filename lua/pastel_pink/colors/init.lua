@@ -64,7 +64,7 @@ function M.setup(opts)
   colors.error = colors.red1
   colors.todo = colors.pink
   colors.warning = colors.yellow
-  colors.info = colors.pink_light
+  colors.info = colors.blue
   colors.hint = colors.teal
 
   colors.rainbow = {

@@ -137,9 +137,9 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#ffd1d6</string>
+				<string>#abddff</string>
 				<key>background</key>
-				<string>#463c3c</string>
+				<string>#3d3d40</string>
 			</dict>
 		</dict>
 		<dict>

@@ -36,15 +36,15 @@ hi CursorLineNr gui=bold guibg=NONE guifg=#ffd1b3
 hi Debug guibg=NONE guifg=#ffd1b3
 hi DiagnosticError guibg=NONE guifg=#d55c74
 hi DiagnosticHint guibg=NONE guifg=#bdeee8
-hi DiagnosticInfo guibg=NONE guifg=#ffd1d6
+hi DiagnosticInfo guibg=NONE guifg=#abddff
 hi DiagnosticUnderlineError gui=undercurl guibg=NONE guisp=#d55c74
 hi DiagnosticUnderlineHint gui=undercurl guibg=NONE guisp=#bdeee8
-hi DiagnosticUnderlineInfo gui=undercurl guibg=NONE guisp=#ffd1d6
+hi DiagnosticUnderlineInfo gui=undercurl guibg=NONE guisp=#abddff
 hi DiagnosticUnderlineWarn gui=undercurl guibg=NONE guisp=#ffe1b3
 hi DiagnosticUnnecessary guibg=NONE guifg=#9c7676
 hi DiagnosticVirtualTextError guibg=#413032 guifg=#d55c74
 hi DiagnosticVirtualTextHint guibg=#3f3f3e guifg=#bdeee8
-hi DiagnosticVirtualTextInfo guibg=#463c3c guifg=#ffd1d6
+hi DiagnosticVirtualTextInfo guibg=#3d3d40 guifg=#abddff
 hi DiagnosticVirtualTextWarn guibg=#463d39 guifg=#ffe1b3
 hi DiagnosticWarn guibg=NONE guifg=#ffe1b3
 hi DiffAdd guibg=#4d5751
@@ -113,8 +113,8 @@ hi MiniFilesTitleFocused gui=bold guibg=#252020 guifg=#d6b0b4
 hi MiniHipatternsFixme gui=bold guibg=#d55c74 guifg=#272222
 hi MiniHipatternsHack gui=bold guibg=#ffe1b3 guifg=#272222
 hi MiniHipatternsNote gui=bold guibg=#bdeee8 guifg=#272222
-hi MiniHipatternsTodo gui=bold guibg=#ffd1d6 guifg=#272222
-hi MiniIconsAzure guibg=NONE guifg=#ffd1d6
+hi MiniHipatternsTodo gui=bold guibg=#abddff guifg=#272222
+hi MiniIconsAzure guibg=NONE guifg=#abddff
 hi MiniIconsBlue guibg=NONE guifg=#abddff
 hi MiniIconsCyan guibg=NONE guifg=#bdeee8
 hi MiniIconsGreen guibg=NONE guifg=#c8f2d0
@@ -130,7 +130,7 @@ hi MiniJump2dSpot gui=bold,nocombine guibg=NONE guifg=#ff5d95
 hi MiniJump2dSpotAhead gui=nocombine guibg=#252020 guifg=#bdeee8
 hi MiniJump2dSpotUnique gui=bold,nocombine guibg=NONE guifg=#ffd1b3
 hi MiniPickBorderText guibg=#252020 guifg=#bdeee8
-hi MiniPickPrompt guibg=#252020 guifg=#ffd1d6
+hi MiniPickPrompt guibg=#252020 guifg=#abddff
 hi MiniStarterCurrent gui=nocombine guibg=NONE
 hi MiniStarterFooter gui=italic guibg=NONE guifg=#ffe1b3
 hi MiniStarterHeader guibg=NONE guifg=#abddff
@@ -138,7 +138,7 @@ hi MiniStarterInactive gui=italic guibg=NONE guifg=#9c7676
 hi MiniStarterItem guibg=#312b2b guifg=#ffeeee
 hi MiniStarterItemBullet guibg=NONE guifg=#d6b0b4
 hi MiniStarterItemPrefix guibg=NONE guifg=#ffe1b3
-hi MiniStarterQuery guibg=NONE guifg=#ffd1d6
+hi MiniStarterQuery guibg=NONE guifg=#abddff
 hi MiniStarterSection guibg=NONE guifg=#d6f3ff
 hi MiniStatuslineDevinfo guibg=#7e6565 guifg=#e6cfcf
 hi MiniStatuslineFileinfo guibg=#7e6565 guifg=#e6cfcf
@@ -213,7 +213,7 @@ hi Special guibg=NONE guifg=#ffd1d6
 hi SpecialKey guibg=NONE guifg=#7e6565
 hi SpellBad gui=undercurl guibg=NONE guisp=#d55c74
 hi SpellCap gui=undercurl guibg=NONE guisp=#ffe1b3
-hi SpellLocal gui=undercurl guibg=NONE guisp=#ffd1d6
+hi SpellLocal gui=undercurl guibg=NONE guisp=#abddff
 hi SpellRare gui=undercurl guibg=NONE guisp=#bdeee8
 hi Statement guibg=NONE guifg=#ffc8d2
 hi StatusLine guibg=#252020 guifg=#e6cfcf
@@ -249,7 +249,7 @@ hi WarningMsg guibg=NONE guifg=#ffe1b3
 hi Whitespace guibg=NONE guifg=#7e6565
 hi WildMenu guibg=#6b575a
 hi WinSeparator gui=bold guibg=NONE guifg=#272222
-hi debugBreakpoint guibg=#463c3c guifg=#ffd1d6
+hi debugBreakpoint guibg=#3d3d40 guifg=#abddff
 hi debugPC guibg=#252020
 hi diffAdded guibg=#4d5751 guifg=#bdecc4
 hi diffChanged guibg=#503c3f guifg=#c7d8ff

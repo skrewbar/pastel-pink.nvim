@@ -70,7 +70,7 @@ local colors = {
   green1 = "#b9f0d0",
   green2 = "#9fd9c2",
   hint = "#bdeee8",
-  info = "#ffd1d6",
+  info = "#abddff",
   magenta = "#ff7ca6",
   magenta2 = "#ff5d95",
   none = "NONE",
@@ -128,7 +128,7 @@ local highlights = {
     fg = "#bdeee8"
   },
   ["@comment.info"] = {
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   ["@comment.note"] = {
     fg = "#bdeee8"
@@ -579,11 +579,11 @@ local highlights = {
   },
   BufferAlternateINFO = {
     bg = "#7e6565",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   BufferAlternateIndex = {
     bg = "#7e6565",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   BufferAlternateMod = {
     bg = "#7e6565",
@@ -591,7 +591,7 @@ local highlights = {
   },
   BufferAlternateSign = {
     bg = "#7e6565",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   BufferAlternateTarget = {
     bg = "#7e6565",
@@ -627,11 +627,11 @@ local highlights = {
   },
   BufferCurrentINFO = {
     bg = "#312b2b",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   BufferCurrentIndex = {
     bg = "#312b2b",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   BufferCurrentMod = {
     bg = "#312b2b",
@@ -675,7 +675,7 @@ local highlights = {
   },
   BufferInactiveINFO = {
     bg = "#352d2d",
-    fg = "#d6b0b4"
+    fg = "#93b9d5"
   },
   BufferInactiveIndex = {
     bg = "#352d2d",
@@ -738,11 +738,11 @@ local highlights = {
   },
   BufferVisibleINFO = {
     bg = "#252020",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   BufferVisibleIndex = {
     bg = "#252020",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   BufferVisibleMod = {
     bg = "#252020",
@@ -750,7 +750,7 @@ local highlights = {
   },
   BufferVisibleSign = {
     bg = "#252020",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   BufferVisibleTarget = {
     bg = "#252020",
@@ -955,7 +955,7 @@ local highlights = {
     fg = "#bdeee8"
   },
   DiagnosticInfo = {
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   DiagnosticInformation = "DiagnosticInfo",
   DiagnosticUnderlineError = {
@@ -967,7 +967,7 @@ local highlights = {
     undercurl = true
   },
   DiagnosticUnderlineInfo = {
-    sp = "#ffd1d6",
+    sp = "#abddff",
     undercurl = true
   },
   DiagnosticUnderlineWarn = {
@@ -986,8 +986,8 @@ local highlights = {
     fg = "#bdeee8"
   },
   DiagnosticVirtualTextInfo = {
-    bg = "#463c3c",
-    fg = "#ffd1d6"
+    bg = "#3d3d40",
+    fg = "#abddff"
   },
   DiagnosticVirtualTextWarn = {
     bg = "#463d39",
@@ -1462,12 +1462,12 @@ local highlights = {
     fg = "#272222"
   },
   MiniHipatternsTodo = {
-    bg = "#ffd1d6",
+    bg = "#abddff",
     bold = true,
     fg = "#272222"
   },
   MiniIconsAzure = {
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   MiniIconsBlue = {
     fg = "#abddff"
@@ -1545,7 +1545,7 @@ local highlights = {
   MiniPickPreviewRegion = "IncSearch",
   MiniPickPrompt = {
     bg = "#252020",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   MiniStarterCurrent = {
     nocombine = true
@@ -1572,7 +1572,7 @@ local highlights = {
     fg = "#ffe1b3"
   },
   MiniStarterQuery = {
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   MiniStarterSection = {
     fg = "#d6f3ff"
@@ -1972,13 +1972,13 @@ local highlights = {
   },
   NotifyINFOBorder = {
     bg = "#312b2b",
-    fg = "#6f5d5e"
+    fg = "#56606b"
   },
   NotifyINFOIcon = {
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   NotifyINFOTitle = {
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   NotifyTRACEBody = {
     bg = "#312b2b",
@@ -2236,11 +2236,11 @@ local highlights = {
   },
   ScrollbarInfo = {
     bg = "NONE",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   ScrollbarInfoHandle = {
     bg = "#3b2f2f",
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   ScrollbarMisc = {
     bg = "NONE",
@@ -2397,7 +2397,7 @@ local highlights = {
   },
   SnacksNotifierBorderInfo = {
     bg = "#312b2b",
-    fg = "#836d6f"
+    fg = "#627280"
   },
   SnacksNotifierBorderTrace = {
     bg = "#312b2b",
@@ -2422,7 +2422,7 @@ local highlights = {
     fg = "#d55c74"
   },
   SnacksNotifierIconInfo = {
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   SnacksNotifierIconTrace = {
     fg = "#edc6ff"
@@ -2441,7 +2441,7 @@ local highlights = {
     fg = "#d55c74"
   },
   SnacksNotifierTitleInfo = {
-    fg = "#ffd1d6"
+    fg = "#abddff"
   },
   SnacksNotifierTitleTrace = {
     fg = "#edc6ff"
@@ -2527,7 +2527,7 @@ local highlights = {
     undercurl = true
   },
   SpellLocal = {
-    sp = "#ffd1d6",
+    sp = "#abddff",
     undercurl = true
   },
   SpellRare = {
@@ -2728,8 +2728,8 @@ local highlights = {
   YankyPut = "Search",
   YankyYanked = "IncSearch",
   debugBreakpoint = {
-    bg = "#463c3c",
-    fg = "#ffd1d6"
+    bg = "#3d3d40",
+    fg = "#abddff"
   },
   debugPC = {
     bg = "#252020"

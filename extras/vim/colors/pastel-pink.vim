@@ -85,7 +85,7 @@ hi Identifier guibg=NONE guifg=#ffeeee
 hi IlluminatedWordRead guibg=#544242
 hi IlluminatedWordText guibg=#544242
 hi IlluminatedWordWrite guibg=#544242
-hi IncSearch guibg=#987e6f guifg=#ffeeee
+hi IncSearch guibg=#505860 guifg=#abddff
 hi Italic gui=italic guibg=NONE guifg=#ffeeee
 hi Keyword gui=italic guibg=NONE guifg=#ffb8b8
 hi LineNr guibg=NONE guifg=#7e6565
@@ -204,7 +204,7 @@ hi PmenuThumb guibg=#7e6565
 hi PreProc guibg=NONE guifg=#c0f0f7
 hi Question guibg=NONE guifg=#ffb8b8
 hi QuickFixLine gui=bold guibg=#6b575a
-hi Search guibg=#987a7f guifg=#ffeeee
+hi Search guibg=#4a3e3f guifg=#ffc8d2
 hi SignColumn guibg=#312b2b guifg=#7e6565
 hi SignColumnSB guibg=#252020 guifg=#7e6565
 hi Sneak guibg=#ff7ca6 guifg=#3b2f2f

@@ -57,7 +57,6 @@ function M.setup(opts)
   colors.bg_visual = Util.blend_bg(colors.pink_pastel, 0.28)
   colors.bg_selection = Util.blend(colors.bg_visual, 0.3, colors.bg2)
   colors.bg_tree_selection = "#544242"
-  colors.bg_search = Util.blend_bg(colors.pink_pastel, 0.5)
   colors.fg_sidebar = colors.fg_dark
   colors.fg_float = colors.fg
 
@@ -66,6 +65,8 @@ function M.setup(opts)
   colors.warning = colors.yellow
   colors.info = colors.blue
   colors.hint = colors.teal
+
+  colors.bg_search = Util.blend_bg(colors.pink_pastel, 0.12)
 
   colors.rainbow = {
     colors.blue,

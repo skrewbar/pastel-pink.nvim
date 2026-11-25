@@ -11,7 +11,7 @@ local colors = {
   bg_float = "#252020",
   bg_highlight = "#3b2f2f",
   bg_popup = "#252020",
-  bg_search = "#987a7f",
+  bg_search = "#4a3e3f",
   bg_selection = "#3e3435",
   bg_sidebar = "#252020",
   bg_status = "#231d1d",
@@ -1231,8 +1231,8 @@ local highlights = {
     bg = "#544242"
   },
   IncSearch = {
-    bg = "#987e6f",
-    fg = "#ffeeee"
+    bg = "#505860",
+    fg = "#abddff"
   },
   IndentBlanklineChar = {
     fg = "#7e6565",
@@ -2267,8 +2267,8 @@ local highlights = {
     fg = "#ffe1b3"
   },
   Search = {
-    bg = "#987a7f",
-    fg = "#ffeeee"
+    bg = "#4a3e3f",
+    fg = "#ffc8d2"
   },
   SidekickDiffAdd = "DiffAdd",
   SidekickDiffContext = "DiffChange",
@@ -2473,7 +2473,7 @@ local highlights = {
     bg = "#544242"
   },
   SnacksPickerPickWin = {
-    bg = "#987a7f",
+    bg = "#4a3e3f",
     bold = true,
     fg = "#ffeeee"
   },

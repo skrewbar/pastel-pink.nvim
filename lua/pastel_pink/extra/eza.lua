@@ -79,7 +79,7 @@ security_context:
   colon: { foreground: "${dark3}" }
   user: { foreground: "${dark5}" }
   role: { foreground: "${blue1}" }
-  typ: { foreground: "${bg_search}" }
+  typ: { foreground: "${pink}" }
   range: { foreground: "${purple}" }
 
 file_type:

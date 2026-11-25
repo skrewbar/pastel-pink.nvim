@@ -72,7 +72,7 @@ security_context:
   colon: { foreground: "#7e6565" }
   user: { foreground: "#9c7676" }
   role: { foreground: "#d6f3ff" }
-  typ: { foreground: "#987a7f" }
+  typ: { foreground: "#ffb8b8" }
   range: { foreground: "#edc6ff" }
 
 file_type:

@@ -58,7 +58,7 @@ hi ErrorMsg guibg=NONE guifg=#d55c74
 hi FloatBorder guibg=#252020 guifg=#d6b0b4
 hi FloatTitle guibg=#252020 guifg=#d6b0b4
 hi FoldColumn guibg=#312b2b guifg=#9c7676
-hi Folded guibg=#7e6565 guifg=#ffb8b8
+hi Folded guibg=#483c3c guifg=#ffb8b8
 hi Function guibg=NONE guifg=#abddff
 hi FzfLuaBorder guibg=#252020 guifg=#d6b0b4
 hi FzfLuaDirPart guibg=NONE guifg=#e6cfcf

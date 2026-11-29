@@ -1051,7 +1051,7 @@ local highlights = {
     fg = "#9c7676"
   },
   Folded = {
-    bg = "#7e6565",
+    bg = "#483c3c",
     fg = "#ffb8b8"
   },
   Function = {
